@@ -208,4 +208,142 @@ The confusion matrix shows how correctly and incorrectly the model classified mo
 ### Classification Report
 
 | Class | Precision | Recall | F1 Score |
-|---|---:|---:
+|---|---:|---:|---:|
+| 0 – Low Cost | 0.99 | 0.98 | 0.98 |
+| 1 – Medium Cost | 0.96 | 0.96 | 0.96 |
+| 2 – High Cost | 0.95 | 0.94 | 0.94 |
+| 3 – Very High Cost | 0.96 | 0.98 | 0.97 |
+
+## 7. Confusion Matrix Visualization
+
+Created a heatmap using Seaborn to visualize the confusion matrix.
+
+The visualization helps identify:
+
+- Correctly classified mobile phones.
+- Incorrect predictions between price categories.
+- Classification performance for individual classes.
+
+## 8. Prediction Probability Analysis
+
+Used the `predict_proba()` method to calculate the probability of a mobile phone belonging to each price category.
+
+Created a probability DataFrame with four columns:
+
+- Low Cost
+- Medium Cost
+- High Cost
+- Very High Cost
+
+This provides additional information about the model's confidence in its predictions.
+
+## 9. Classification Threshold Experimentation
+
+Experimented with different probability thresholds:
+
+- 0.2
+- 0.3
+- 0.4
+
+Analyzed the predicted class distribution and accuracy for each threshold.
+
+The notebook reported 96.5% accuracy for all three threshold experiments.
+
+## 10. Prediction on New Mobile Data
+
+Created a new mobile phone record with sample specifications, including:
+
+- Battery power: 1500
+- RAM: 2500
+- Internal memory: 32
+- Processor cores: 4
+- Screen resolution: 800 × 1200
+- Battery talk time: 15
+
+Applied the previously fitted StandardScaler and used the trained Logistic Regression model to predict its price category.
+
+**Sample prediction result:**
+
+- Predicted class: 2
+- Predicted category: High Cost Mobile
+
+The model also generated probability estimates for all four price categories.
+
+## 11. Key Skills Demonstrated
+
+- Python Programming
+- Data Loading and Manipulation
+- Exploratory Data Analysis (EDA)
+- Data Cleaning
+- Data Preprocessing
+- Feature Selection
+- Train-Test Splitting
+- Feature Scaling
+- Logistic Regression
+- Multiclass Classification
+- Model Training and Prediction
+- Confusion Matrix Analysis
+- Classification Metrics
+- Prediction Probability Analysis
+- Data Visualization
+
+## 12. Repository Structure
+
+```text
+Mobile-Price-Logistic-Regression/
+│
+├── Mobile Price Logistic Regression.ipynb
+├── train.csv
+├── test.csv
+├── README.md
+└── .gitignore
+```
+
+## 13. How to Run the Project
+
+**Step 1:** Clone the repository.
+
+```bash
+git clone https://github.com/SaiLeela88/Mobile-Price-Logistic-Regression.git
+```
+
+**Step 2:** Navigate to the project folder.
+
+```bash
+cd Mobile-Price-Logistic-Regression
+```
+
+**Step 3:** Install the required libraries.
+
+```bash
+pip install pandas numpy matplotlib seaborn scikit-learn jupyter
+```
+
+**Step 4:** Launch Jupyter Notebook.
+
+```bash
+jupyter notebook
+```
+
+**Step 5:** Open `Mobile Price Logistic Regression.ipynb` and run the notebook cells sequentially.
+
+Ensure that `train.csv` is available in the same working directory as the notebook.
+
+## 14. Conclusion
+
+In this project, I successfully developed a Logistic Regression model to predict mobile phone price ranges based on different hardware specifications.
+
+I performed data loading, exploratory data analysis, data cleaning, feature selection, train-test splitting, and feature scaling before training the model.
+
+The model achieved **96.5% accuracy**, with a weighted F1 score of approximately 96.5% on the test split.
+
+I also evaluated the model using a confusion matrix, precision, recall, and classification report. Additionally, I explored prediction probabilities, experimented with different classification thresholds, and tested the model using a new mobile phone record.
+
+Through this project, I gained practical experience in implementing Logistic Regression for multiclass classification and understanding the complete Machine Learning workflow.
+
+---
+
+**Project:** Mobile Price Prediction Using Logistic Regression  
+**Algorithm:** Logistic Regression  
+**Language:** Python  
+**Repository:** [GitHub – Mobile Price Logistic Regression](https://github.com/SaiLeela88/Mobile-Price-Logistic-Regression)
